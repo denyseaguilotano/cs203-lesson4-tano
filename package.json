@@ -1,0 +1,24 @@
+{
+  "name": "cs203-lesson4-tano",
+  "version": "1.0.0",
+  "description": "To run the script, use: python hello.py",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/denyseaguilotano/cs203-lesson4-tano.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/denyseaguilotano/cs203-lesson4-tano/issues"
+  },
+  "homepage": "https://github.com/denyseaguilotano/cs203-lesson4-tano#readme",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  }
+}
