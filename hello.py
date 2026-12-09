@@ -1,2 +1,5 @@
 
-print("Hello, CS 203!")
+def greet(name):
+    return f"Hello, {name}!"
+
+print(greet("CS 203"))
